@@ -6,13 +6,19 @@
 
 القوائم • الحوارات والترجمة النصية • الفحص • الأغراض • الملاحظات والصحف • القصص المصوّرة • التلميحات
 
-### [⬇ حمّل التعريب — النسخة اليدوية (21 ميجابايت)](https://github.com/AbudiHadi/silver-pines-arabic/raw/main/download/SilverPines-Arabic.zip)
+### [⬇ حمّل التعريب — النسخة اليدوية (128 ميجابايت)](https://github.com/AbudiHadi/silver-pines-arabic/releases/latest/download/SilverPines-Arabic.zip)
 
-<sub>الإصدار 1.0.3 • كل الإصدارات: [صفحة Releases](https://github.com/AbudiHadi/silver-pines-arabic/releases/latest)</sub>
+<sub>الإصدار 1.0.4 • كل الإصدارات: [صفحة Releases](https://github.com/AbudiHadi/silver-pines-arabic/releases/latest)</sub>
 
 </div>
 
 ---
+
+## ما الجديد في 1.0.4
+
+- متوافق مع تحديث اللعبة الأخير (Steam build 27470357). الإصدار 1.0.3 لا يعمل مع هذا التحديث.
+- ترجمة الأسطر السبعة الجديدة التي أضافها التحديث: تبويب «تعديلات اللعب» في الخيارات، و«إعادة البدء من نقطة الحفظ»، و«إضافات».
+- تحديث الترجمة لتطابق تصحيحات النص الإنجليزي في التحديث.
 
 ## ما الجديد في 1.0.3
 
@@ -48,7 +54,7 @@
 
 العربية تظهر **مكان الإنجليزية**: اترك لغة اللعبة على English.
 
-التعريب مبني على Steam build 26489514. إذا حدّثت Steam اللعبة فقد تعود النصوص إلى الإنجليزية: أعد نسخ ملفات التعريب.
+التعريب مبني على Steam build 27470357. إذا حدّثت Steam اللعبة فقد تعود النصوص إلى الإنجليزية: أعد نسخ ملفات التعريب.
 
 ---
 
@@ -57,13 +63,13 @@
 1. **أغلق اللعبة تماما.**
 2. افتح مجلد اللعبة: في Steam اضغط بزر الفأرة الأيمن على **Silver Pines** ← **Manage** ← **Browse local files**.
 3. فك ضغط `SilverPines-Arabic.zip`، ثم انسخ المجلد **`Carpenter_Data`** منه والصقه داخل مجلد اللعبة واختر
-   **استبدال الملفات / Replace**. يستبدل 101 ملفا داخل `Carpenter_Data\StreamingAssets\aa\StandaloneWindows64`.
+   **استبدال الملفات / Replace**. يستبدل 102 ملفا داخل `Carpenter_Data\StreamingAssets\aa\StandaloneWindows64`.
 4. شغّل اللعبة واترك اللغة على **English**.
 
 > **مهم:** يجب أن تبقى أسماء الملفات **بالضبط** كما هي. ملف بجانب الأصلي باسم آخر **ستتجاهله اللعبة**.
 
 <details>
-<summary><b>قائمة الملفات التي يستبدلها التعريب (101)</b></summary>
+<summary><b>قائمة الملفات التي يستبدلها التعريب (102)</b></summary>
 
 <br>
 
@@ -170,6 +176,7 @@
 - `team17_auto_base_scene_assets_assets_systemmenu.bundle`
 - `team17_auto_base_scene_assets_compressed_assets_ending_beach.bundle`
 - `team17_auto_base_scene_assets_compressed_assets_vendingmachine.bundle`
+- `team17_auto_patch_general_compressed_assets_tooltip_66c8818040295e0afc90306e2804fa40.bundle`
 
 </details>
 
